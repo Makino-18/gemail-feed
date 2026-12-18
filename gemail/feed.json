@@ -1,0 +1,26 @@
+{
+  "format": "gemailsystem.feed",
+  "version": 1,
+  "publisher": "",
+  "mails": [
+    {
+      "id": "test-1",
+      "sender": "Makino",
+      "title": "测试邮件的标题",
+      "body": [
+        {
+          "text": "测试邮件的正文"
+        }
+      ],
+      "expireDays": 14,
+      "subtitle": "测试邮件的副标题",
+      "attachments": [
+        {
+          "item": "minecraft:diamond",
+          "count": 1
+        }
+      ],
+      "sendAt": "2026-12-18 21:46"
+    }
+  ]
+}
