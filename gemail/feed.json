@@ -21,6 +21,56 @@
         }
       ],
       "sendAt": "2026-12-18 21:46"
+    },
+    {
+      "id": "gift-terminal-1",
+      "sender": "P.A.I.M.O.N",
+      "title": "发信终端大派送",
+      "body": [
+        {
+          "text": "这样就可以"
+        },
+        {
+          "text": "随时",
+          "color": "#D9A441"
+        },
+        {
+          "text": "给其他人"
+        },
+        {
+          "text": "发邮件",
+          "color": "#D9A441"
+        },
+        {
+          "text": "了！\n不过现在似乎还有一些问题"
+        },
+        {
+          "text": "(对手指)\n",
+          "italic": true,
+          "strike": true
+        },
+        {
+          "text": "来测！",
+          "bold": true
+        },
+        {
+          "text": "→"
+        },
+        {
+          "text": "点我测试",
+          "color": "#6FA8FF",
+          "underline": true,
+          "link": "https://space.bilibili.com/401742377"
+        }
+      ],
+      "expireDays": 21,
+      "attachments": [
+        {
+          "item": "gemailsystem:mail_terminal",
+          "count": 1
+        }
+      ],
+      "sendAt": "2026-12-19 18:00"
     }
   ]
 }
